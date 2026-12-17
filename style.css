@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, Helvetica, sans-serif
+    margin 0,; 
+    background:  #fef9ef;
+    color: #3b2f2f;
+}
+
+.topbar {
+    background:#4a2c1a;
+    color: #fef9ef;
+    padding: 24px;
+    text-align: center;
+
+ 
+}
+ h2 {
+    color:#4a2c1a;
+    font-size: 24px;
+    text-decoration-style: dashed;
+    text-decoration-line: underline;
+    text-decoration-color: #c8893b;
+    padding-bottom: 8px;
+
+ }
+h1 {
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 8;
+}
+
+.slogan {
+    color: #f5d6a8, ;
+    margin: 0;
+
+
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+
+}
+
+.menu {
+    background: #fef9ef;
+    margin-bottom: 16px;
+    border: 2px solid;
+    border-radius: 12px;
+    padding: 16px;
+    margin: bottom 16px; 
+    box-sizing: border-box;
+    box-shadow: 2px 4px 8px rgba(0,0,0,0.2);
+
+
+}
+
+h3, p {
+    margin-top: 0;
+    margin-bottom: 8px;
+    
+    margin-top: 0;
+    margin-bottom: 8px;
+    
+}
+ .harga {
+
+    color: #b45309;
+    font-weight:bold;
+    font-size: 18px;
+
+ }
+
+ .beli {
+
+    display:inline-block ;
+    padding: 10px 24px;
+    background:#4a2c1a;
+    color: #fef9ef;
+    border-radius: 8px;
+    tekst-decoration: none;
+ }
+
+ .spesial {
+    border: 2px dashed red;
+    background: #fff1e6 ; 
+    
+
+ }
+
+ #info {
+
+    background: #fde68a;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 24px;
+ 
+}
+
+.lencana {
+    background: #dc2626;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 11px;
+    margin-left: 8px;
+    display: inline-block;
+    border-radius: 50% ;
+    line-height: 25px;
+
+}
